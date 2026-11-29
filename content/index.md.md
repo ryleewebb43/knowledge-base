@@ -13,4 +13,8 @@ title: Template for Knowledge Base Docs Websites
 - [[community-management]]
 - [[content-calenders]]
 - [[short-form-video]]
+-  [[marketing-funnel.jpg]]
+-  [[social-media-guide.pdf]]
+
+
 
