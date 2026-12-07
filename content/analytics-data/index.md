@@ -1,11 +1,15 @@
 ---
-title: Analytics & Data
+title: "Analytics & Data"
+date: 2026-12-07
 ---
 
 # Analytics & Data
 
-Welcome to the Analytics & Data section.
+Marketing analytics transforms raw campaign traffic and user interactions into actionable insights that guide budget allocation, conversion optimization, and revenue growth.
 
-## Related Categories
+## Pages in This Section
 
-Data analysis helps evaluate performance across marketing channels, including [[knowledge-base/content/example-category-01/social-media/Index|social media]].
+* [[analytics-data/ga4-setup-tracking|GA4 Setup & Event Tracking]] — Configuring event-based tracking, conversions, and UTM hygiene.
+* [[analytics-data/conversion-funnels-attribution|Conversion Funnels & Attribution]] — Mapping multi-touch customer journeys and channel credit.
+* [[analytics-data/kpi-dashboards-reporting|KPI Dashboards & Reporting]] — Designing executive dashboards focused on actionable metrics.
+* [[analytics-data/ab-testing-metrics|A/B Testing & Statistical Metrics]] — Running controlled experiments with valid sample sizes and confidence thresholds.
